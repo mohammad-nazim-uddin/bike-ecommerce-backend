@@ -2,8 +2,10 @@ import express from "express";
 import AllRoutes from "./routes/index.js";
 import mongoose from "mongoose";
 import dotenv from "dotenv"
+import cors from "cors";
 const app = express();
-app.use(express.json()); 
+app.use(express.json());
+app.use(cors());
 dotenv.config();
 
 app.get("/", (req, res) => {
