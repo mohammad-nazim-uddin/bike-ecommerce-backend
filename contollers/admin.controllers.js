@@ -135,7 +135,6 @@ export const deleteBike = async (req, res) => {
   }
 };
 
-
 export const getOrders = async (req, res) => {
   try {
     const allOrders = await Order.find({}).populate("user purchasedbikes");
